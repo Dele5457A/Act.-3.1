@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1315.0" style="-fx-background-color: #000;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox prefHeight="250.0" prefWidth="200.0">
+         <VBox.margin>
+            <Insets left="50.0" right="50.0" top="50.0" />
+         </VBox.margin>
+         <children>
+            <VBox prefHeight="250.0" prefWidth="463.0">
+               <children>
+                  <HBox prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <Label prefHeight="142.0" prefWidth="286.0" text="10:09" textFill="WHITE">
+                           <font>
+                              <Font size="96.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="BOTTOM_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="142.0" prefWidth="206.0" text="PM" textFill="WHITE">
+                           <font>
+                              <Font size="30.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <Label alignment="BOTTOM_LEFT" prefHeight="54.0" prefWidth="458.0" text="Monday, 28 December 2020 " textFill="WHITE">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <Pane prefHeight="200.0" prefWidth="200.0" HBox.hgrow="ALWAYS" />
+            <VBox alignment="CENTER" prefHeight="250.0" prefWidth="283.0">
+               <children>
+                  <Label alignment="BOTTOM_LEFT" prefHeight="54.0" prefWidth="458.0" text="Al-mina, North" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="36.0" />
+                     </font>
+                  </Label>
+                  <Label alignment="BOTTOM_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="54.0" prefWidth="399.0" text="Trioli - Labanon" textFill="WHITE">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <VBox prefHeight="200.0" prefWidth="100.0" stylesheets="@values/style.css" VBox.vgrow="ALWAYS" />
+      <HBox prefHeight="320.0" prefWidth="200.0" spacing="40.0" styleClass="bottom-container" stylesheets="@values/style.css">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="320.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="320.0" prefWidth="320.0">
+                     <children>
+                        <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/weather_sun_sunny_sunshine_icon_124153.png" />
+                           </image>
+                        </ImageView>
+                        <VBox alignment="CENTER" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+                           <children>
+                              <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="TODAY" textFill="WHITE">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label alignment="CENTER" prefHeight="142.0" prefWidth="286.0" text="12°" textFill="WHITE">
+                                 <font>
+                                    <Font size="72.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="TUE" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="80.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@img/weather_sun_sunny_sunshine_icon_124153.png" />
+                     </image>
+                  </ImageView>
+                  <Label alignment="CENTER" prefHeight="75.0" prefWidth="160.0" text="13°" textFill="WHITE">
+                     <font>
+                        <Font size="64.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="890.0" layoutY="10.0" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+                     <children>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="WED" textFill="WHITE">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="80.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/weather_cloudy_sun_cloud_icon_124155.png" />
+                           </image>
+                        </ImageView>
+                        <Label alignment="CENTER" prefHeight="75.0" prefWidth="160.0" text="12°" textFill="WHITE">
+                           <font>
+                              <Font size="64.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="710.0" layoutY="10.0" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="THU" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="80.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@img/weather_cloud_cloudy_icon_124152.png" />
+                     </image>
+                  </ImageView>
+                  <Label alignment="CENTER" prefHeight="75.0" prefWidth="160.0" text="10°" textFill="WHITE">
+                     <font>
+                        <Font size="64.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="710.0" layoutY="10.0" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="FRY" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="80.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@img/weather_rain_raining_cloud_cloudy_icon_124154.png" />
+                     </image>
+                  </ImageView>
+                  <Label alignment="CENTER" prefHeight="75.0" prefWidth="160.0" text="7°" textFill="WHITE">
+                     <font>
+                        <Font size="64.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="890.0" layoutY="10.0" prefHeight="298.0" prefWidth="160.0" spacing="20.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="45.0" prefWidth="102.0" styleClass="days_background" stylesheets="@values/style.css" text="SAT" textFill="WHITE">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="80.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@img/weather_snow_ice_icon_124163.png" />
+                     </image>
+                  </ImageView>
+                  <Label alignment="CENTER" prefHeight="75.0" prefWidth="160.0" text="-1°" textFill="WHITE">
+                     <font>
+                        <Font size="64.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</VBox>

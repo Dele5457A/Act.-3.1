@@ -1,0 +1,16 @@
+.primary-background{
+    -fx-background-color: #E4ECEF;
+}
+
+.secondary-background{
+    -fx-background-color: #9999EF;
+}
+.card{
+    -fx-background-color: #fff;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10.0, 0, 0, 10.0);
+}
+.button{
+    -fx-background-color: #9999EF;
+    -fx-background-radius: 50;
+}

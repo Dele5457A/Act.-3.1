@@ -1,0 +1,10 @@
+.white-background{
+    -fx-background-color: #fff;
+}
+
+.button-container{
+    -fx-border-color: #AFAFB3;
+}
+.primary-color{
+    -fx-background-color: #F8F8F8;
+}
